@@ -23,7 +23,7 @@ class ProductsPage extends StatelessWidget {
               ),
             ),
             centerTitle: true,
-            backgroundColor: Color.fromARGB(255, 115, 49, 125),
+            backgroundColor: Color.fromARGB(255, 96, 41, 104),
             elevation: 0,
             iconTheme: IconThemeData(color: Colors.white),
             actions: [
